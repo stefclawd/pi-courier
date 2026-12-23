@@ -1,6 +1,6 @@
 # `/pmctl suspend`(手动挂起项目进程)spec #388(PR1)
 
-来源 issue:#388(maintainer 评审意见拆分为 PR1 手动挂起 / PR2 自动挂起 `idleSuspendMinutes`;本文只覆盖 PR1)。
+来源 issue:#388(maintainer 评审意见拆分为 PR1 手动挂起 / PR2 自动挂起 `idleSuspendMinutes`;本文只覆盖 PR1;PR2 见 docs/specs/388-idle-suspend.md)。
 
 ## Problem Statement
 
